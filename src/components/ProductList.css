@@ -1,0 +1,198 @@
+/* 🌌 Layout Wrapper */
+.product-list-wrapper {
+    min-height: 100vh;
+    background-color: #1e1e1e;
+    /* ให้ตรงกับด้านซ้าย */
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* 🌟 Main Container - Center it! */
+.product-list-container {
+    width: 100%;
+    padding: 20px 40px;
+}
+
+/* 🧭 Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+/* 🔍 Filter Bar */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.filter-bar select,
+.filter-bar input {
+    flex: 1 1 280px;
+    max-width: 320px;
+    min-width: 200px;
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #333;
+    transition: all 0.2s ease;
+}
+
+.filter-bar select:focus,
+.filter-bar input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+/* 📦 Products Grid */
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* ✅ จัดให้สินค้าอยู่ตรงกลางแนวนอน */
+    gap: 20px;
+    /* ✅ เพิ่มช่องว่างระหว่างสินค้า */
+    margin-top: 32px;
+}
+
+/* 🧊 Product Card */
+.product-card {
+    width: 260px;
+    background: white;
+    border-radius: 8px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease-in-out;
+}
+
+/* 🖼 Image */
+.product-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* 🔤 Info */
+.product-info {
+    margin-top: 10px;
+    text-align: left;
+}
+
+.product-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.product-price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.discount-text {
+    color: #dc3545;
+    margin-left: 5px;
+}
+
+.original-price {
+    color: #6c757d;
+    font-size: 0.9rem;
+    text-decoration: line-through;
+}
+
+/* 🎛️ Buttons */
+.btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-right: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+.btn:disabled {
+    background: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-info {
+        text-align: center;
+    }
+
+    .product-card {
+        max-width: 100%;
+    }
+}
+
+/* 🌙 Dark Mode */
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #f8f9fa;
+}
+
+body.dark-mode .product-card {
+    background: #2a2a2a;
+    border-color: #444;
+}
+
+body.dark-mode .product-name,
+body.dark-mode .product-price,
+body.dark-mode .original-price {
+    color: #f8f9fa;
+}
+
+body.dark-mode .filter-bar select,
+body.dark-mode .filter-bar input {
+    background-color: #2a2a2a;
+    color: #f1f1f1;
+    border: 1px solid #555;
+}
+
+body.dark-mode .filter-bar input::placeholder {
+    color: #aaa;
+}
